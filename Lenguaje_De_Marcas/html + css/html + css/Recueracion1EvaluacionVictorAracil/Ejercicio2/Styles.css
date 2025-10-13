@@ -1,0 +1,33 @@
+body {
+  font-family: sans-serif;
+  background: #F2F2F2;
+  color: #2E2E2E;
+  padding: 20px;
+}
+
+h1, h2 {
+  margin: 0;
+}
+
+nav ul {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+  list-style: none;
+  border-top: 1px solid #ccc;
+}
+
+nav a {
+  display: block;
+  padding: 8px 15px;
+  background: #D8D8D8;
+  color: #848484;
+  border: 1px solid #778;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: #A4A4A4;
+  color: #000;
+  border-color: #227;
+}

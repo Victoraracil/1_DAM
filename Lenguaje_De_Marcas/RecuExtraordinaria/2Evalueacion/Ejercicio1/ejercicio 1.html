@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+</head>
+        <script src="Ejercicio1.js"></script>
+<body>
+    <h1>EMBALSES</h1>
+
+    <form>
+        <h3>Embalse:
+            <br/>
+        </h3>
+        <label>Código</label>
+        <input type="text" id="codigo" />
+        <span id="mensajes"></span>
+        <br/>
+        <br/>
+        <input type="button" id="botonConsultar" value="Consulta del embalse" />
+    </form>
+
+
+    <script type="text/javascript">
+        window.onload = function () {
+            document.getElementById("botonConsultar").addEventListener("click", validaCodigo);
+        };
+
+        function validaCodigo() {
+            let campo = document.getElementById("codigo");
+            let mensaje = document.getElementById("mensajes");
+            let boton = document.getElementById("botonConsultar");
+
+            let valor = campo.value.trim();
+            let patron = /^[A-Za-z]{3}-\d{2}$/;
+
+            if (patron.test(valor)) {
+                // Código válido
+                campo.value = valor.toUpperCase(); // convertir a mayúsculas
+                mensaje.textContent = "Código correcto";
+                mensaje.style.backgroundColor = "#249140";
+                mensaje.style.color = "white";
+                boton.value = "Acceder";
+                boton.style.backgroundColor = "#f0b27a";
+            } else {
+                // Código inválido
+                mensaje.textContent = "Código incorrecto. Debe tener 3 letras, un guion y 2 números (Ej: ABC-12)";
+                mensaje.style.backgroundColor = "#ff0000";
+                mensaje.style.color = "white";
+                campo.focus();
+            }
+        }
+    </script>
+</body>

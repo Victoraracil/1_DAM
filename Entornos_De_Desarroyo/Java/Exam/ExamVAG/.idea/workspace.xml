@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="05edb85e-d6cc-4e65-98fe-ea1ffd9fcd2f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Ejercicios_VIctor.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Ejercicios_VIctor.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Actividad_inicial.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Actividad_inicial.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Ejercicio1.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Ejercicio1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Ejercicio2.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Ejercicio2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Ejercicio3.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Ejercicio3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Ejercicio4.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Ejercicio4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Ejercicio5.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Ejercicio5.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/HolaMundo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/HolaMundo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Operadores.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Operadores.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Practica3.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Practica3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/src/Practica4.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/src/Practica4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../untitled/untitled.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../untitled/untitled.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2tzRJflCPjU9oCkCTUqQyR5zp0N" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/instituto/1 DAM/Entornos_de_desarrollo/Java",
+    "onboarding.tips.debug.path": "C:/Users/Mumponet2006/Desktop/Ejercicios_Victor/Exam/ExamVAG/src/main/java/org/example/Main.java"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\instituto\1 DAM\Entornos_de_desarrollo\Java\" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="05edb85e-d6cc-4e65-98fe-ea1ffd9fcd2f" name="Changes" comment="" />
+      <created>1741352846637</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1741352846637</updated>
+    </task>
+    <servers />
+  </component>
+</project>

@@ -16,6 +16,11 @@ class Disparo : Sprite
         imagen = "|";
     }
 
+    public Disparo() : base(0, 0, "|", ConsoleColor.Yellow)
+    {
+        activo = false;
+    }
+
     // Establecer el disparo como activo o no
     public void SetActivo(bool a)
     {

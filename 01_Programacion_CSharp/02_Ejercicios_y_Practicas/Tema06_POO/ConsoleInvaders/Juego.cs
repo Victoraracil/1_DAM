@@ -14,15 +14,14 @@ class Juego
     public void Lanzar()
     {
         Bienvenida b = new Bienvenida();
-        b.LanzarBienvenida();
         do
         {
+            b.LanzarBienvenida();
             if (b.GetSalir() == false)
             {
                 Partida p = new Partida();
                 p.LanzarPartida();
             }
-        }while (b.GetSalir() == true);
-        
+        } while (b.GetSalir() == false);
     }
 }

@@ -10,7 +10,6 @@ margen de la pantalla.*/
 internal class Nave : Sprite
 {
     private Disparo disparo;
-    public Disparo[] disparos;
 
     // Vidas restantes
     private int vidas;
@@ -29,17 +28,19 @@ internal class Nave : Sprite
     }
     public void MoverDerecha()
     {
-        MoverA(this.x - 1, this.y);
+        if (this.x < Parametros.ANCHO - imagen.Length - 2)
+            MoverA(this.x + 2, this.y);
     }
     public void MoverIzquierda()
     {
-        MoverA(this.x + 1, this.y);
+        if (this.x > 1)
+            MoverA(this.x - 2, this.y);
     }
     public void Disparar()
     {
         if (!disparo.GetActivo())
         {
-            disparo.MoverA(x, y - 1);
+            disparo.MoverA(x + 1, y - 1);
             disparo.SetActivo(true);
         }
     }
@@ -47,7 +48,7 @@ internal class Nave : Sprite
     {
         if (disparo.GetActivo())
         {
-            if (disparo.GetY() > 0)
+            if (disparo.GetY() > 1)
                 disparo.MoverA(disparo.GetX(), disparo.GetY() - 1);
             else
             {
@@ -65,6 +66,11 @@ internal class Nave : Sprite
         disparo.Dibujar();
         Console.ResetColor();
     }
+    public Disparo GetDisparo()
+    {
+        return disparo;
+    }
+
     public int GetVidas()
     {
         return vidas;

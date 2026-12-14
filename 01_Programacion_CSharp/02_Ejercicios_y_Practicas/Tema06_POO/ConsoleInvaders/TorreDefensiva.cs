@@ -10,7 +10,7 @@ class TorreDefensiva : Sprite
         new StringBuilder(new String('*', Parametros.ANCHO_TORRE))
     };
 
-    public TorreDefensiva(int x, int y, StringBuilder[] ladrillos, ConsoleColor.color)
+    public TorreDefensiva(int x, int y) : base(x, y, new String('*', Parametros.ANCHO_TORRE), ConsoleColor.Cyan)
     {
         this.x = x;
         this.y = y;

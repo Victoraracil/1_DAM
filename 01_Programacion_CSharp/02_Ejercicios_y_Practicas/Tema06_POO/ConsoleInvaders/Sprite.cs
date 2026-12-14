@@ -52,9 +52,7 @@ class Sprite
         }
         else
         {
-            Console.SetCursorPosition(x, y);
-            for (int i = 0; i < imagen.Length; i++)
-                Console.Write(" ");
+            Borrar();
             SetX(x);
             SetY(y);
             Dibujar();

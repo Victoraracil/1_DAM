@@ -19,9 +19,9 @@ class BloqueEnemigos
                 if (i == 0)
                     enemigos[i, j] = new EnemigoTipo1(j * Parametros.SEPARACION_ENEMIGOS, 5, "]_[", ConsoleColor.Red);
                 else if (i == 1)
-                    enemigos[i, j] = new EnemigoTipo2(j * Parametros.SEPARACION_ENEMIGOS, 7, "]_[", ConsoleColor.Yellow);
+                    enemigos[i, j] = new EnemigoTipo2(j * Parametros.SEPARACION_ENEMIGOS, 7, "].[", ConsoleColor.Yellow);
                 else
-                    enemigos[i, j] = new EnemigoTipo3(j * Parametros.SEPARACION_ENEMIGOS, 9, "]_[", ConsoleColor.Green);
+                    enemigos[i, j] = new EnemigoTipo3(j * Parametros.SEPARACION_ENEMIGOS, 9, ")-(", ConsoleColor.Green);
             }
         }
 
@@ -75,6 +75,9 @@ class BloqueEnemigos
         else
             referencia = GetEnemigoIzquierdo();
 
+        if (referencia == null)
+            return;
+
         // Intentamos mover en la dirección actual si se puede. Si no, cambiamos 
         // la dirección de movimiento
         if ((referencia.GetX() < Parametros.ANCHO-
@@ -91,8 +94,14 @@ class BloqueEnemigos
         }
         else
         {
-            // Cambiar la dirección de movimiento
+            // Cambiar la dirección de movimiento y bajar una fila
             direccion = -direccion;
+            for (int i = 0; i < enemigos.GetLength(0); i++)
+                for (int j = 0; j < enemigos.GetLength(1); j++)
+                {
+                    enemigos[i, j].MoverA(enemigos[i, j].GetX(),
+                        enemigos[i, j].GetY() + 1);
+                }
         }
     }
 
@@ -150,26 +159,60 @@ class BloqueEnemigos
     }
     public void ComprobarColisionConNave(Nave nave)
     {
-        int j = 0;
-        bool colision = false;
-        while (j < nave.disparos.Length && !colision)
+        if (disparo.GetActivo() && nave.ColisionaCon(disparo))
         {
-            if (nave.disparos[j].GetActivo() && nave.ColisionaCon(nave.disparos[j]))
-            {
-                nave.disparos[j].SetActivo(false);
-                nave.disparos[j].MoverA(0, 0);
-                nave.SetVidas(nave.GetVidas() - 1);
-                nave.MoverA(Parametros.ANCHO / 2,
-                    Parametros.ALTO - 5);
-                colision = true;
-            }
-            j++;
+            disparo.SetActivo(false);
+            disparo.MoverA(0, 0);
+            nave.SetVidas(nave.GetVidas() - 1);
+            nave.MoverA(Parametros.ANCHO / 2, nave.GetY());
         }
+    }
 
-        if (colision)
-        {
-            LimpiarDisparos(nave.disparos);
-        }
+    public void ComprobarColisionConDisparo(Nave nave)
+    {
+        Disparo d = nave.GetDisparo();
+        for (int i = 0; i < enemigos.GetLength(0); i++)
+            for (int j = 0; j < enemigos.GetLength(1); j++)
+            {
+                if (d.GetActivo() && enemigos[i, j].GetActivo() && enemigos[i, j].ColisionaCon(d))
+                {
+                    enemigos[i, j].SetActivo(false);
+                    enemigos[i, j].Borrar();
+                    d.SetActivo(false);
+                    d.MoverA(0, 0);
+
+                    if (enemigos[i, j] is EnemigoTipo1)
+                        nave.SetPuntos(nave.GetPuntos() + Parametros.PUNTOS_ENEMIGO1);
+                    else if (enemigos[i, j] is EnemigoTipo2)
+                        nave.SetPuntos(nave.GetPuntos() + Parametros.PUNTOS_ENEMIGO2);
+                    else
+                        nave.SetPuntos(nave.GetPuntos() + Parametros.PUNTOS_ENEMIGO3);
+                }
+            }
+    }
+
+    public bool QuedanEnemigos()
+    {
+        for (int i = 0; i < enemigos.GetLength(0); i++)
+            for (int j = 0; j < enemigos.GetLength(1); j++)
+                if (enemigos[i, j].GetActivo())
+                    return true;
+        return false;
+    }
+
+    // Mira si algún enemigo ha bajado hasta la Y indicada
+    public bool HanLlegadoA(int y)
+    {
+        for (int i = 0; i < enemigos.GetLength(0); i++)
+            for (int j = 0; j < enemigos.GetLength(1); j++)
+                if (enemigos[i, j].GetActivo() && enemigos[i, j].GetY() >= y)
+                    return true;
+        return false;
+    }
+
+    public Disparo GetDisparo()
+    {
+        return disparo;
     }
 
     // Quita los disparos activos cuando la nave ha sido alcanzada
